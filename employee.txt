@@ -1,2 +1,0 @@
-echo "employee : babu" >employee.txt
-

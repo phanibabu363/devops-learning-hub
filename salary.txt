@@ -1,2 +1,0 @@
-echo "salary :100000" > salary.txt
-
