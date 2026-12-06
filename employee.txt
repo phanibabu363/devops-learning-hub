@@ -1,0 +1,2 @@
+echo "employee ;name -babu" > employee.txt
+
