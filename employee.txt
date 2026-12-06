@@ -1,4 +1,0 @@
-echo "employee : babu" >employee.txt
-echo "departement -devops" >employee.txt
-echo " new feature in progress" > employee.txt
-
