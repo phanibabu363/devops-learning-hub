@@ -1,0 +1,3 @@
+echo "employee : babu" >employee.txt
+echo "departement -devs" >employee.txt
+
