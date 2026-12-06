@@ -1,7 +1,0 @@
-<<<<<<< HEAD
-echo "employee : babu" >employee.txt
-echo "departement -devs" >employee.txt
-=======
-echo "employee ;name -babu" > employee.txt
->>>>>>> 9e6b5f27e7c63a284605cf89b564ea96040dd434
-
