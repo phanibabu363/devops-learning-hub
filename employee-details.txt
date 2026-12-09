@@ -1,0 +1,19 @@
+Employee ID : E101
+Name        : Phani
+Department  : DevOps
+Salary      : 50000
+
+Employee ID : E102
+Name        : Ramesh
+Department  : Linux
+Salary      : 45000
+
+Employee ID : E103
+Name        : Suresh
+Department  : AWS
+Salary      : 55000
+
+Employee ID : E104
+Name        : Mahesh
+Department  : Kubernetes
+Salary      : 60000
